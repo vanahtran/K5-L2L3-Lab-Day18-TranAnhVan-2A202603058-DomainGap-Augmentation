@@ -1,0 +1,12 @@
+{
+  "real": 1,
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100
+  },
+  "note": "Giảm synthetic từ 200 xuống 100 để kiểm tra việc giảm tỷ lệ mô phỏng có cải thiện ảnh thật."
+}

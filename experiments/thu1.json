@@ -1,0 +1,12 @@
+{
+  "real": 1,
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 200
+  },
+  "note": "Thêm 200 ảnh synthetic để kiểm tra tác động của trộn dữ liệu so với real_only."
+}

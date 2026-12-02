@@ -1,0 +1,14 @@
+{
+  "real": 1,
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "synth": {
+    "count": 100
+  },
+  "note": "Thêm lật ngang xác suất 0.5 so với thu2 để kiểm tra khả năng tổng quát hướng xuất hiện."
+}
